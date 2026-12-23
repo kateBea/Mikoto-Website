@@ -1,6 +1,7 @@
 /* The navigation bar, in both modes: the Mikoto coral (#ff4935), darker. */
 :root {
   --md-primary-fg-color: #c22f1e;
+  --md-primary-fg-color--dark: #8f2114;
   --md-primary-bg-color: #ffffff;
   --md-primary-bg-color--light: #ffffffcc;
 }
@@ -15,4 +16,58 @@
 [data-md-color-scheme="slate"] {
   --md-typeset-a-color: #ff7d6e;
   --md-accent-fg-color: #ffaca2;
+}
+
+/*
+ * Top bar and sidebar on wide windows. The theme makes a tab of every section and shows only the
+ * open one in the sidebar. Here the bar keeps Home and Getting Started (the first and third entry
+ * of nav in mkdocs.yml), and the sidebar lists all sections.
+ */
+.md-tabs__item:not(:nth-child(1)):not(:nth-child(3)) {
+  display: none;
+}
+
+@media screen and (min-width: 76.25em) {
+  .md-nav--lifted > .md-nav__list > .md-nav__item:not(:first-child) {
+    display: block;
+    margin: 0;
+  }
+
+  .md-nav--lifted > .md-nav__list > .md-nav__item:first-child {
+    display: none;
+  }
+
+  /* Section titles, with the arrow in front. */
+  .md-nav--lifted > .md-nav__list > .md-nav__item > .md-nav__link {
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    gap: 0.3rem;
+    margin: 0;
+    padding: 0.5rem 0;
+    position: static;
+    box-shadow: none;
+    background: none;
+    color: var(--md-typeset-a-color);
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+  }
+
+  .md-nav--lifted > .md-nav__list > .md-nav__item > .md-nav__link:not(.md-nav__container) {
+    pointer-events: auto;
+  }
+
+  .md-nav--lifted > .md-nav__list > .md-nav__item > .md-nav__link .md-nav__icon {
+    display: block;
+    margin: 0;
+  }
+
+  [dir] .md-nav--lifted > .md-nav__list > .md-nav__item > .md-nav:not(.md-nav--secondary) {
+    margin-left: 0.6rem;
+  }
+
+  /* Closed until its title is clicked. */
+  .md-nav--lifted .md-nav__toggle:not(:checked):not(:indeterminate) ~ .md-nav[data-md-level="1"] {
+    display: none;
+  }
 }

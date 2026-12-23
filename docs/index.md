@@ -1,9 +1,3 @@
----
-hide:
-  - navigation
-  - toc
----
-
 # Mikoto
 
 Mikoto is an open-source game engine and editor written in C++26. Development started in 2023, after a first renderer built by following [LearnOpenGL](https://learnopengl.com/), and it has since grown into a place to explore graphics programming, engine architecture and the tools that games are made with.

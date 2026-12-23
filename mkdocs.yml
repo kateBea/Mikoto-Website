@@ -32,4 +32,45 @@ extra:
 
 nav:
   - Home: index.md
-  - Get Started: get-started.md
+  - About:
+      - Introduction: about/introduction.md
+      - List of features: about/list-of-features.md
+      - System requirements: about/system-requirements.md
+      - Frequently asked questions: about/frequently-asked-questions.md
+      - Complying with licenses: about/complying-with-licenses.md
+  - Getting Started:
+      - Introduction: getting-started/introduction.md
+      - Step by step: getting-started/step-by-step.md
+      - Your first 2D game: getting-started/your-first-2d-game.md
+      - Your first 3D game: getting-started/your-first-3d-game.md
+  - Manual:
+      - Best practices: manual/best-practices.md
+      - Troubleshooting: manual/troubleshooting.md
+      - Editor introduction: manual/editor-introduction.md
+      - 2D: manual/2d.md
+      - 3D: manual/3d.md
+      - Animation: manual/animation.md
+      - Assets pipeline: manual/assets-pipeline.md
+      - Audio: manual/audio.md
+      - Export: manual/export.md
+      - Input handling: manual/input-handling.md
+      - Math: manual/math.md
+      - Networking: manual/networking.md
+      - Performance: manual/performance.md
+      - Physics: manual/physics.md
+      - Rendering: manual/rendering.md
+      - Scripting: manual/scripting.md
+      - Shaders: manual/shaders.md
+      - User interface (UI): manual/user-interface.md
+  - Engine Details:
+      - Engine architecture: engine-details/engine-architecture.md
+      - Engine development: engine-details/engine-development.md
+      - Editor development: engine-details/editor-development.md
+      - Mikoto file formats: engine-details/mikoto-file-formats.md
+  - Class Reference:
+      - All classes: class-reference/all-classes.md
+      - Globals: class-reference/globals.md
+      - Components: class-reference/components.md
+      - Assets: class-reference/assets.md
+      - Other objects: class-reference/other-objects.md
+      - Value types: class-reference/value-types.md
