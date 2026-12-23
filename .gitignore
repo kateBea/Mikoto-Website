@@ -3,3 +3,4 @@ site/
 venv/
 __pycache__/
 *.py[cod]
+_to_delete/

@@ -1,4 +1,7 @@
-# Mikoto-Website
-Mikoto's docs
+# Mikoto Docs
 
-[Website](https://katebea.github.io/Mikoto-Website/)
+```powershell
+.venv\Scripts\activate
+pip install -r requirements.txt
+python -m mkdocs serve
+```
