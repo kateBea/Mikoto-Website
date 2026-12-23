@@ -33,6 +33,30 @@ jobs:
       - name: Build site
         run: mkdocs build --strict
 
+      # The C++ API reference comes from the comments in the engine's headers, on its develop branch.
+      - name: Checkout the engine's headers
+        uses: actions/checkout@v4
+        with:
+          repository: kateBea/Mikoto
+          ref: develop
+          path: engine
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /Docs/
+            *.hh
+            *.md
+            /Mikoto-Editor/Resources/Branding/Mikoto_Branding02/Exports/*.svg
+
+      - name: Build the API reference
+        if: hashFiles('engine/Docs/CMakeLists.txt') != ''
+        run: |
+          curl -fsSL https://github.com/doxygen/doxygen/releases/download/Release_1_14_0/doxygen-1.14.0.linux.bin.tar.gz | tar xz
+          export PATH="$PWD/doxygen-1.14.0/bin:$PATH"
+          cmake -S engine/Docs -B api
+          cmake --build api --target MikotoDocs
+          cp -r api/html site/api
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:

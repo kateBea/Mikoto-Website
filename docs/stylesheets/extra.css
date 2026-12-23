@@ -53,6 +53,11 @@
     text-transform: uppercase;
   }
 
+  /* An entry without pages of its own has no arrow: its title starts where the others do. */
+  .md-nav--lifted > .md-nav__list > .md-nav__item:not(.md-nav__item--nested) > .md-nav__link {
+    padding-left: 1.2rem;
+  }
+
   .md-nav--lifted > .md-nav__list > .md-nav__item > .md-nav__link:not(.md-nav__container) {
     pointer-events: auto;
   }
