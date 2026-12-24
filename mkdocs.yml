@@ -89,3 +89,21 @@ nav:
       - Other objects: class-reference/other-objects.md
       - Value types: class-reference/value-types.md
   - API Reference: https://katebea.github.io/Mikoto-Website/api/
+  - Scripting API:
+      - Overview: scripting-api/index.md
+      - Scripts and messages: scripting-api/scripts.md
+      - Actors and transforms: scripting-api/actors-and-transforms.md
+      - Math: scripting-api/math.md
+      - Input: scripting-api/input.md
+      - Time and debugging: scripting-api/time-and-debugging.md
+      - Scenes and settings: scripting-api/scenes-and-settings.md
+      - Physics: scripting-api/physics.md
+      - Joints: scripting-api/joints.md
+      - Animation: scripting-api/animation.md
+      - Cameras: scripting-api/cameras.md
+      - Audio and video: scripting-api/audio-and-video.md
+      - Rendering and effects: scripting-api/rendering-and-effects.md
+      - Sprites and tilemaps: scripting-api/sprites-and-tilemaps.md
+      - World: scripting-api/world.md
+      - User interface: scripting-api/user-interface.md
+      - Enumerations: scripting-api/enumerations.md
